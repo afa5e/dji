@@ -1,3 +1,2 @@
-robomaster>=0.1.1
-numpy>=1.18
-opencv-python>=4.2
+# No dependencies required — pure Python sockets
+# Optional: opencv-python (for video frame decoding)
